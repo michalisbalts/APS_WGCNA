@@ -4,7 +4,7 @@ Weighted Gene Co-expression Network Analysis (WGCNA) of RNA-seq data from thromb
 
 ## Study Overview
 
-- **Samples**: 91 total (46 APS patients, 45 healthy controls)
+- **Samples**: 91 total (62 APS patients, 29 healthy controls)
 - **Genes analyzed**: 8,190 (after filtering from 19,920)
 - **Modules identified**: 5 co-expression modules
 - **Key finding**: Yellow and brown modules correlate with APS (merged p=0.035)
@@ -79,14 +79,14 @@ BiocManager::install(c("DESeq2", "clusterProfiler", "org.Hs.eg.db", "ReactomePA"
 
 ## Module Summary
 
-| Module | Genes | Hub Genes | APS Correlation | p-value |
-|--------|-------|-----------|-----------------|---------|
-| Turquoise | 2,436 | - | r = -0.006 | 0.956 |
-| Blue | 1,987 | - | r = -0.078 | 0.460 |
-| **Brown** | 1,234 | 38 | r = 0.19 | 0.069 |
-| **Yellow** | 1,176 | 31 | r = 0.22 | 0.076 |
-| Green | 1,167 | - | r = 0.012 | 0.907 |
-| **Merged YB** | 2,410 | 69 | **r = 0.22** | **0.035** |
+| Module | Genes | APS Correlation | p-value |
+|--------|-------|-----------------|---------|
+| Turquoise | 349 | r = 0.006 | 0.956 |
+| Blue | 171 | r = -0.078 | 0.460 |
+| **Brown** | 144 | r = 0.209 | 0.046 |
+| **Yellow** | 42 | r = 0.187 | 0.076 |
+| Green | 34 | r = -0.012 | 0.907 |
+| **Merged YB** | 186 | **r = 0.221** | **0.035** |
 
 ## Supplementary Table Mapping
 
